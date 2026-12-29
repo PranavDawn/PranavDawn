@@ -1,16 +1,12 @@
-### Hi there 👋
+# Hi, I'm Pranav 👋
 
-<!--
-**PranavDawn/PranavDawn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study computer science at the University of Washington, where I'm a TA for CSE 331 (Software Design and Implementation).
 
-Here are some ideas to get you started:
+**What I work on**
+- **AI evaluation:** built a benchmarking framework for image-to-3D models at Makers@UW
+- **Full-stack apps:** built [Ripe](https://ripe.cooking) with two teammates at DubHacks 2026. It turns grocery receipts into a tracked pantry and meal plans
+- **Next:** joining the UW Math AI Lab in January 2027
 
-- 🔭 I’m currently working on testing
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools:** Python, Java, C/C++, TypeScript, React Native, Node.js, Postgres
+
+[LinkedIn](https://www.linkedin.com/in/pranavdawn)
